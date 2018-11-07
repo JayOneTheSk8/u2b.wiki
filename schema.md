@@ -1,1 +1,1 @@
--sample text-
+# Database Schema
