@@ -44,28 +44,90 @@
         id: 1,
         email: "vloggy@vlogger.com",
         username: "Vloggy G",
-        uploadIds: [1, 2, 4, 5]
+        uploadIds: [1, 2, 4, 5],
+        commentIds: [3, 4]
       },
       2: {
         id: 2,
         email: "4ax@fiveminuteemail.com",
         username: "Craig Maegers",
-        uploadIds: [3]
+        uploadIds: [3],
+        commentIds: [8]
       },
       3: {
         id: 3,
         email: "ExampLee@something.com",
         username: "Examp Lee",
-        uploadIds: []
+        uploadIds: [],
+        commentIds: [1, 7]
       },
       4: {
         id: 4,
         email: "someone@somesite.com",
         username: "Onesum Anyone",
-        uploadIds: []
+        uploadIds: [],
+        commentIds: [2, 5, 6]
       },
     }
 
+    comments: {
+      1: {
+        id: 1,
+        body: "Nice bro.",
+        parentCommentId: null,
+        authorId: 3,
+        videoId: 1  
+      }
+      2: {
+        id: 2,
+        body: "BOOOOO!!!",
+        parentCommentId: null,
+        authorId: 4,
+        videoId: 1  
+      }
+      3: {
+        id: 3,
+        body: "Thanks, man.",
+        parentCommentId: 1,
+        authorId: 1,
+        videoId: 1  
+      }
+      4: {
+        id: 4,
+        body: "No one cares. Don't like? Don't watch.",
+        parentCommentId: 2,
+        authorId: 1,
+        videoId: 1  
+      }
+      5: {
+        id: 5,
+        body: "lolololololololol",
+        parentCommentId: 2,
+        authorId: 4,
+        videoId: 1  
+      }
+      6: {
+        id: 6,
+        body: "13333377",
+        parentCommentId: null,
+        authorId: 4,
+        videoId: 3  
+      }
+      7: {
+        id: 7,
+        body: "fake",
+        parentCommentId: null,
+        authorId: 3,
+        videoId: 3  
+      }
+      8: {
+        id: 8,
+        body: "r!6h+?",
+        parentCommentId: 6,
+        authorId: 2,
+        videoId: 3  
+      }
+    }
 
     ui: {
       uploading: true/false,
