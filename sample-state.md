@@ -7,21 +7,27 @@
         title: "My day at the park",
         url: "www.googledocslink.com/channel/3/video/0",
         description: "The day I spent at the park. I saw a tiger",
-        uploaderId: 1
+        uploaderId: 1,
+        likes: 2,
+        dislikes: 0
       },
       2: {
         id: 2,
         title: "VlogMyJog (Day 1)",
         url: "www.googledocslink.com/channel/3/video/1",
         description: "Hey guys, today I have a real treat for you. I'm going to show you how to find a good place to run. Like and subscribe for more content!",
-        uploaderId: 1
+        uploaderId: 1,
+        likes: 1,
+        dislikes: 1
       },
       3: {
         id: 3,
         title: "1337 4@X 4 L!F3",
         url: "www.googledocslink.com/channel/2/video/0",
         description: "We got some 1337 4@X for your everyday life. Like and subscribe",
-        uploaderId: 2
+        uploaderId: 2,
+        likes: 3,
+        dislikes: 1
       },
       4: {
         id: 4,
@@ -29,13 +35,17 @@
         url: "www.googledocslink.com/channel/1/video/0",
         description: "Hey there beautiful boys and girls. I'm back again with another ASMR video. Listen with earphones for best quality",
         uploaderId: 1,
+        likes: 1,
+        dislikes: 2
       },
       5: {
         id: 5,
         title: "Potato Chip ASMR",
         url: "www.googledocslink.com/channel/1/video/1",
         description: "Hey there beautiful boys and girls. I'm back again with another ASMR video. Listen with earphones for best quality",
-        uploaderId: 1
+        uploaderId: 1,
+        likes: 1,
+        dislikes: 1
       }
     },
 
@@ -45,28 +55,36 @@
         email: "vloggy@vlogger.com",
         username: "Vloggy G",
         uploadIds: [1, 2, 4, 5],
-        commentIds: [3, 4]
+        commentIds: [3, 4],
+        likedVideoIds: [3],
+        dislikedVideoIds: []
       },
       2: {
         id: 2,
         email: "4ax@fiveminuteemail.com",
         username: "Craig Maegers",
         uploadIds: [3],
-        commentIds: [8]
+        commentIds: [8],
+        likedVideoIds: [3, 5],
+        dislikedVideoIds: [4]
       },
       3: {
         id: 3,
         email: "ExampLee@something.com",
         username: "Examp Lee",
         uploadIds: [],
-        commentIds: [1, 7]
+        commentIds: [1, 7],
+        likedVideoIds: [1, 2, 4, 5],
+        dislikedVideoIds: [3]
       },
       4: {
         id: 4,
         email: "someone@somesite.com",
         username: "Onesum Anyone",
         uploadIds: [],
-        commentIds: [2, 5, 6]
+        commentIds: [2, 5, 6],
+        likedVideoIds: [1, 3],
+        dislikedVideoIds: [2, 4, 5]
       },
     }
 
