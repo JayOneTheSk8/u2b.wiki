@@ -1,3 +1,0 @@
-```ruby
-map { |noting| }
-```
