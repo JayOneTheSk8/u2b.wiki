@@ -23,3 +23,11 @@
 * ``POST /api/comments`` - create a comment
 * ``PATCH /api/comments/:id`` - edit a comment
 * ``DELETE /api/comments/:id`` - remove comment
+
+### ``likes``
+* ``POST /api/video/:video_id/likes`` - like a video
+* ``DELETE /api/video/:video_id/likes`` - remove "like" from a video
+
+### ``dislikes``
+* ``POST /api/video/:video_id/dislikes`` - dislike a video
+* ``DELETE /api/video/:video_id/dislikes`` - remove "dislike" from a video
