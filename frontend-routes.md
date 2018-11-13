@@ -11,9 +11,9 @@ Component Hierarchy:
 Components in (main content):
 * ``/``
     * ``HomePage``
-* ``login``
+* ``/login``
     * ``Session Form``
-* ``signup``
+* ``/signup``
     * ``Session Form``
 * ``/users/:userId``
-    * ````
+    * ``UserChannel``
