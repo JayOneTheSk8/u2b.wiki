@@ -23,6 +23,7 @@
 ### ``comments``
 * ``GET /api/videos/:video_id/comments`` - get all comments for given video
 * ``POST /api/videos/:video_id/comments`` - create a comment
+* ``GET /api/videos/:video_id/comments/:id`` - bring back information on one comment
 * ``PATCH /api/videos/:video_id/comments/:id`` - edit a comment
 * ``DELETE /api/videos/:video_id/comments/:id`` - remove comment
 
