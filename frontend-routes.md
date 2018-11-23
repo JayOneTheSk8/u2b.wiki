@@ -15,5 +15,7 @@ Components in (main content):
     * ``Session Form``
 * ``/signup``
     * ``Session Form``
+* ``/videos/:videoId``
+    * ``Video show page``
 * ``/users/:userId``
     * ``UserChannel``
