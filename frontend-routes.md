@@ -8,6 +8,8 @@ Component Hierarchy:
         * (main content)
 
 Components in (main content):
+* ``Modal``
+
 * ``/``
     * ``VideoIndexContainer``
 * ``/videos/:videoId``
