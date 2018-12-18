@@ -9,7 +9,6 @@ Component Hierarchy:
 
 Components in (main content):
 * ``Modal``
-
 * ``/``
     * ``VideoIndexContainer``
 * ``/videos/:videoId``
