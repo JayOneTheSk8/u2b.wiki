@@ -6,16 +6,25 @@ Component Hierarchy:
     * ``App``
         * ``NavBar``
         * (main content)
-        * ``Footer``
 
 Components in (main content):
 * ``/``
-    * ``HomePage``
-* ``/login``
-    * ``Session Form``
-* ``/signup``
-    * ``Session Form``
+    * ``VideoIndexContainer``
 * ``/videos/:videoId``
-    * ``Video show page``
-* ``/users/:userId``
-    * ``UserChannel``
+    * ``VideoShowContainer``
+* ``/users/:userId/videos``
+    * ``UserVideoIndexContainer``
+* ``/users/:userId/subscriptions``
+    * ``SubscriptionsPageContainer``
+* ``/users/:userId/edit``
+    * ``UserEditFormContainer``
+* ``/results``
+    * ``SearchPage``
+* ``/upload``
+    * ``VideoUploadContainer``
+* ``/videos/:videoId/edit``
+    * ``EditVideoContainer``
+* ``/signup``
+    * ``SigninFormContainer``
+* ``/login``
+    * ``LoginFormContainer``
